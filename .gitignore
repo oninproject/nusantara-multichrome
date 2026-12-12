@@ -1,0 +1,28 @@
+# Data pribadi pengguna — JANGAN pernah masuk repo
+ProfilAkun/
+data.json
+data-akun.txt
+proton-*.conf
+*.conf
+Screenshots/
+
+# Hasil build
+bin/
+obj/
+publish/
+*.exe
+*.zip
+*.bak
+
+
+
+
+
+
+
+
+
+
+
+
+
