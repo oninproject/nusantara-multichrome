@@ -1,0 +1,120 @@
+MULTI CHROME — semua akun dalam SATU jendela aplikasi
+======================================================
+
+Tampilannya: daftar akun di sebelah KIRI, browsernya terbuka
+DI SAMPINGNYA, di dalam aplikasi yang sama. Tidak ada jendela baru.
+Klik akun lain, isi browser langsung berganti.
+
+PASANG / UPDATE:
+- Baru pertama kali: ekstrak ZIP ke folder mana saja
+  (mis. Desktop atau D:\MultiChrome), klik dua kali MultiChrome.exe.
+- Update dari versi lama: GANTI file MultiChrome.exe saja di folder
+  yang sama. Folder ProfilAkun dan file data jangan diutak-atik,
+  biar akun dan loginmu tetap kebawa. Simpan exe lama sebagai
+  cadangan (ganti namanya) sebelum menimpa, buat jaga-jaga.
+- Popup biru "Windows protected your PC" itu peringatan biasa
+  untuk aplikasi baru: klik "More info" lalu "Run anyway", sekali saja.
+
+DAFTAR AKUN (kiri):
+- Klik nama akun untuk membuka/menyalakan browsernya.
+  Titik di lingkaran akun: hijau = menyala, abu = off.
+- Tiap akun punya tombol ikon:
+    VPN  = nyala/matikan VPN Psiphon untuk akun ini (lihat bawah)
+    ✎    = ganti nama akun
+    ⏻    = Off: matikan browser akun ini saja (hemat RAM).
+           Login tetap tersimpan, klik namanya untuk menyalakan lagi.
+    🗑   = Hapus akun + login tersimpannya (ada konfirmasi).
+- Klik kanan akun: menu lengkap, termasuk pindah grup.
+- Akun bisa dikelompokkan (mis. Airdrop, Pribadi, Kerja).
+  Klik kepala grup untuk melipat/membuka. Pindah grup lewat klik kanan.
+- Urutan akun bisa digeser: tahan baris akun, seret naik/turun, lepas.
+- Daftar auto-mengecil jadi kolom nomor kalau mouse menjauh,
+  melebar lagi kalau mouse mendekat. Tombol "Kunci" menahan
+  daftar tetap terbuka; "Lepas" kembali ke auto.
+- Tombol hijau "+ Tambah Chrome" untuk menambah akun.
+
+TAB (atas):
+- Satu akun bisa buka banyak tab. Tombol + untuk tab baru,
+  ✕ di tab untuk menutup (atau klik tengah mouse).
+- Pintasan keyboard: Ctrl+T tab baru, Ctrl+W tutup tab,
+  Ctrl+Tab pindah tab, Ctrl+L ke kolom alamat, F11 layar penuh.
+- Menutup tab terakhir = akun jadi Off.
+- Tab yang terbuka tersimpan; akun dinyalakan lagi, tabnya kembali.
+
+FAVORIT (barisan di bawah kolom alamat):
+- Klik favorit untuk membukanya di akun yang aktif.
+- Tombol ★ menyimpan halaman yang lagi dibuka jadi favorit.
+- Klik kanan favorit untuk menghapusnya.
+- Favorit juga tampil di halaman awal tiap tab baru.
+
+VPN PER AKUN — BEDA NEGARA TIAP AKUN (mesin Psiphon bawaan):
+- Klik tombol VPN di akun mana pun, pilih negaranya:
+  Amerika, Jepang, Canada, Belgia, Belanda, Jerman, Inggris,
+  Singapura, Australia, Prancis, atau Otomatis.
+- Tiap akun menjalankan mesin VPN-nya sendiri-sendiri, jadi
+  Chrome 1 bisa Amerika, Chrome 2 Jepang, Chrome 3 Canada,
+  BERSAMAAN. Akun yang VPN-nya mati tetap koneksi biasa.
+- Tidak perlu aplikasi Psiphon terpisah lagi — mesinnya sudah
+  satu paket di file psiphon-tunnel-core.exe di samping aplikasi.
+  JANGAN pisahkan kedua file .exe itu; selalu satu folder.
+  Aplikasi Psiphon yang kemarin didownload boleh ditutup/dihapus.
+- Karena mesinnya di dalam aplikasi kita, VPN ini TIDAK
+  mengubah koneksi aplikasi lain di laptop (Chrome asli dll
+  tetap IP biasa).
+- Sambungan pertama tiap akun bisa makan waktu 10-60 detik
+  (tulisan "menyambung..." di baris akun). Sesudah itu lebih cepat.
+- Cek penunjuk IP di kanan atas untuk memastikan IP + negaranya.
+Catatan:
+- Kecepatan gratisan Psiphon dibatasi sekitar 2 Mbps per akun:
+  cukup buat browsing, bukan buat download besar.
+- Kadang negara pilihan lagi penuh/tidak tersedia; aplikasi
+  akan bilang "belum tersambung" — coba negara lain atau
+  matikan-nyalakan VPN-nya.
+- Windows/Defender mungkin bertanya izin untuk
+  psiphon-tunnel-core.exe saat pertama jalan: izinkan (Allow).
+
+LAINNYA:
+- 📷 di kanan atas: screenshot halaman, tersimpan di folder
+  "Screenshots" di samping aplikasi.
+- ⚙ di atas daftar akun: pengaturan tampilan — tema gelap/terang/
+  Midnight/Sunset/Ocean/Sakura, warna aksen, ukuran huruf, gambar
+  latar halaman awal, nama aplikasi, suara klik.
+- F11: layar penuh. Tombol ⛶ di kanan atas: mode fokus (semua bar
+  disembunyikan). Esc untuk keluar.
+- Klik kanan akun: ganti warna akun sendiri + pasang foto profil.
+- Di bawah daftar akun ada jam + ringkasan (akun menyala, VPN aktif,
+  lama online hari ini).
+- Notifikasi kecil muncul di pojok kanan bawah saat VPN tersambung
+  atau screenshot tersimpan (klik notifikasi screenshot untuk membuka
+  foldernya).
+
+CATATAN JUJUR:
+- Browser di dalam aplikasi memakai mesin bawaan Windows
+  (mesinnya Edge, satu keluarga Chromium dengan Chrome), bukan
+  Chrome asli — Chrome memang tidak bisa ditanam di aplikasi lain.
+  Situs tampil sama, tapi ekstensi Chrome tidak ikut.
+- Login Google kadang-kadang minta verifikasi ekstra. Itu normal.
+- Kalau muncul pesan mesin browser (WebView2) belum terpasang,
+  pasang/update Microsoft Edge, lalu buka lagi aplikasinya.
+
+PENTING — JANGAN DIHAPUS:
+- Folder "ProfilAkun": di situlah login semua akun tersimpan.
+- File "data.json": daftar akun, grup, favorit, pengaturan.
+- Kalau mau memindahkan aplikasi, pindahkan satu folder utuh.
+
+
+VPN CEPAT (WARP & PROTON)
+-------------------------
+Selain negara-negara Psiphon (bisa beda negara per akun, tapi lambat),
+menu VPN sekarang punya dua jalur cepat:
+- Cepat (WARP): langsung bisa dipakai, negara otomatis.
+- Proton (cepat): perlu file proton.conf di folder aplikasi.
+  Cara ambil: login account.protonvpn.com -> Downloads ->
+  WireGuard configuration -> pilih negara -> Create -> Download,
+  ganti nama file-nya jadi proton.conf, taruh di folder ini.
+Semua tetap per akun, tidak mengganggu aplikasi lain.
+File .exe di folder ini ada 4 dan harus tetap bersama:
+MultiChrome.exe, psiphon-tunnel-core.exe, wireproxy.exe, wgcf.exe.
+
+BERSIHKAN CACHE
+Klik kanan akun > Bersihkan cache. Cache akun itu dibersihkan biar ringan, login tetap aman.
